@@ -1,0 +1,35 @@
+{
+  "formTitle": "Welcome Back",
+  "formDescription": "Sign in to your account.",
+  "storageKey": "loginFormData",
+  "submitLabel": "Sign In",
+  "successMessage": "Signed in successfully!",
+  "fields": [
+    {
+      "id": "email",
+      "name": "email",
+      "fieldType": "TEXT",
+      "inputType": "email",
+      "label": "Email Address",
+      "placeholder": "Enter your email address",
+      "defaultValue": "",
+      "validation": {
+        "required": { "value": true, "message": "Email address is required" },
+        "maxLength": { "value": 100, "message": "Email must not exceed 100 characters" }
+      }
+    },
+    {
+      "id": "password",
+      "name": "password",
+      "fieldType": "TEXT",
+      "inputType": "password",
+      "label": "Password",
+      "placeholder": "Enter your password",
+      "defaultValue": "",
+      "validation": {
+        "required": { "value": true, "message": "Password is required" },
+        "minLength": { "value": 8, "message": "Password must be at least 8 characters" }
+      }
+    }
+  ]
+}
